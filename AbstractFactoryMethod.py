@@ -18,8 +18,9 @@
 # |
 # Singh     King
 
+# it provides interface for creating families of related objects without specifying their concrete objects
 
-
+# eg of abstract factory method is notification system in which we can send mail notification/alert/push notification etc
 
 from abc import abstractmethod
 class Burger:
